@@ -700,7 +700,7 @@ body {
   width: 31%;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 20px;
 }
 
 .service_img {
@@ -1017,7 +1017,7 @@ body {
 
 .about_card {
   width: 49%;
-  height: 11vh;
+  height: 15vh;
   border: 1px solid #eeeeee;
   background-color: #f8f8f8;
   border-radius: 10px;
@@ -1057,7 +1057,7 @@ body {
   align-items: center;
   justify-content: space-between;
 
-  background-image: url('../assets/bg3.png');
+  background-image: url('../assets/1 page/bg3.png');
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -1899,7 +1899,7 @@ html, body {
 
 .infra_section {
   width: 100%;
-  min-height: 470px;
+  height: 470px;
 }
 
 .infra_box {
