@@ -175,7 +175,6 @@ body {
   background-color: #eaf5ed;
   color: #3b9254;
   cursor: pointer;
-  transition: background-color 0.25s ease, color 0.25s ease;
 }
 
 .hero_arrow_prev {
