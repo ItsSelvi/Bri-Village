@@ -136,7 +136,6 @@ body {
   flex-direction: column;
   gap: 40px;
   border-top: 3vh solid transparent;
-  border-bottom: 5vh solid transparent;
 }
 
 .services_title {
